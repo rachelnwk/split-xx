@@ -6,4 +6,5 @@ Inspired by the Caldera and TOTEM, I wanted the bluetooth & wireless capability 
   -  Tons of battery life (3600mAh)
 
 Caldera: https://github.com/christianselig/caldera-keyboard
+
 TOTEM: https://github.com/GEIGEIGEIST/TOTEM
